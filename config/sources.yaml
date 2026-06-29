@@ -1,0 +1,77 @@
+- name: Hypebeast
+  type: media
+  feed_url: https://hypebeast.com/feed
+  homepage_url: https://hypebeast.com
+  enabled: true
+  trust_score: 0.8
+- name: Highsnobiety
+  type: media
+  feed_url: https://www.highsnobiety.com/feed/
+  homepage_url: https://www.highsnobiety.com
+  enabled: true
+  trust_score: 0.75
+- name: Fashionista
+  type: media
+  feed_url: https://fashionista.com/.rss/full/
+  homepage_url: https://fashionista.com
+  enabled: true
+  trust_score: 0.75
+- name: Vogue
+  type: media
+  feed_url: https://www.vogue.com/feed/rss
+  homepage_url: https://www.vogue.com
+  enabled: true
+  trust_score: 0.8
+- name: GQ
+  type: media
+  feed_url: https://www.gq.com/feed/rss
+  homepage_url: https://www.gq.com
+  enabled: true
+  trust_score: 0.7
+- name: Teen Vogue
+  type: media
+  feed_url: https://www.teenvogue.com/feed/rss
+  homepage_url: https://www.teenvogue.com
+  enabled: true
+  trust_score: 0.7
+- name: Dazed
+  type: media
+  feed_url: https://www.dazeddigital.com/rss
+  homepage_url: https://www.dazeddigital.com
+  enabled: true
+  trust_score: 0.7
+- name: Sneaker News
+  type: media
+  feed_url: https://sneakernews.com/feed/
+  homepage_url: https://sneakernews.com
+  enabled: true
+  trust_score: 0.7
+  max_per_run: 1
+  note: Niche sneaker signal. Capped so footwear does not dominate the dashboard.
+- name: The Business of Fashion
+  type: trade
+  feed_url: https://www.businessoffashion.com/feed/
+  homepage_url: https://www.businessoffashion.com
+  enabled: true
+  trust_score: 0.75
+- name: WWD
+  type: trade
+  feed_url: https://wwd.com/feed/
+  homepage_url: https://wwd.com
+  enabled: true
+  trust_score: 0.75
+- name: GDELT Fashion Signal
+  type: gdelt
+  feed_url: https://api.gdeltproject.org/api/v2/doc/doc
+  homepage_url: https://www.gdeltproject.org
+  enabled: true
+  trust_score: 0.6
+  query: '(fashion OR runway OR collection OR apparel OR luxury OR textile OR handbag OR outerwear)'
+  note: Broad public-news API signal used to reduce single-magazine trend bias.
+- name: Example Brand Newsroom
+  type: brand
+  feed_url: https://example.com/rss
+  homepage_url: https://example.com
+  enabled: false
+  trust_score: 0.5
+  note: Sample only. Replace with a verified public brand newsroom RSS feed.
